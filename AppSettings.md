@@ -1,1 +1,2 @@
 # AppSettings
+* ConnectionStrings : Your connectionString
