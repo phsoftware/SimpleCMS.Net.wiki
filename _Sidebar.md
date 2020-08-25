@@ -1,2 +1,2 @@
 # Admin
-[Admin Settings](Admin Settings)
+[Settings](Admin-Settings)
