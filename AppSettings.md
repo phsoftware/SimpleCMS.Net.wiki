@@ -1,4 +1,7 @@
 # AppSettings
 * ConnectionStrings : Your connectionString
 * CustomServerSettings
-  * ForceHttpsRedirection : **True** or **False**; True to force redirection to https with code 301
+  * ForceHttpsRedirection : 
+      * Values : True/False
+      * True to force redirection to https with code 301
+      * False if your server not allowed HTTPS
