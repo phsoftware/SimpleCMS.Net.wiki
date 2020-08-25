@@ -1,5 +1,5 @@
 # AppSettings
-* ConnectionStrings : Your connectionString
+* ConnectionStrings : ConnectionString to your database
 * CustomServerSettings
   * ForceHttpsRedirection : 
       * Values : True/False
