@@ -1,2 +1,2 @@
 # Admin
-Settings
+[Admin Settings](Admin Settings)
